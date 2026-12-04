@@ -34,8 +34,20 @@ export const tousLesPrenoms = (personnes) => {
  *   { nom: "Grace", notes: [10, 14] }
  * ]) → [{ nom: "Ada", total: 45 }, { nom: "Grace", total: 24 }]
  */
-export const totalPoints = (etudiantes) => {
-  // à compléter
+export const totalPoints = (etudiants) => {
+  let result = []
+
+  etudiants.forEach(etudiant => {
+      let totalNote = 0
+      
+      etudiant.notes.forEach(note => {
+          totalNote = totalNote + note
+      })
+
+      result.push({nom: etudiant.nom, total: totalNote})
+  })
+
+  return result
 }
 
 /**

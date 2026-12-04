@@ -11,17 +11,24 @@ describe("tousLesPrenoms", () => {
       { nom: "Lovelace", prenoms: ["Ada", "Augusta"] }, 
       { nom: "Hopper", prenoms: ["Grace"] }
     ])).toEqual(["Ada", "Augusta", "Grace"])
-    
   })
 
   it("retourne un tableau vide, si le tableau d'entrée est vide ou pas de prénom", () => {
-    expect(tousLesPrenoms([])).toEqual([]);
-  });
+    expect(tousLesPrenoms([])).toEqual([])
+  })
 
 })
 
 describe("totalPoints", () => {
-  it.todo("à compléter")
+
+  it("retourne les objets etudiant > {nom + totalPoint}", () => {
+    expect(totalPoints([
+      { nom: "prenom1", notes: [12, 18] }, 
+      { nom: "prenom2", notes: [16] }
+    ])).toEqual([{ nom: "prenom1", total: 30 }, 
+      { nom: "prenom2", total: 16 }])
+  })
+
 })
 
 describe("aMaitriseCompetence", () => {
