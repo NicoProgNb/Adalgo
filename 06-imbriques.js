@@ -13,7 +13,15 @@
  * ]) → ["Ada", "Augusta", "Grace"]
  */
 export const tousLesPrenoms = (personnes) => {
-  // à compléter
+
+  const result = []
+  personnes.forEach(personne => {
+      personne.prenoms.forEach(prenom => {
+          result.push(prenom)
+      })
+  })
+
+  return result
 }
 
 /**
@@ -26,8 +34,20 @@ export const tousLesPrenoms = (personnes) => {
  *   { nom: "Grace", notes: [10, 14] }
  * ]) → [{ nom: "Ada", total: 45 }, { nom: "Grace", total: 24 }]
  */
-export const totalPoints = (etudiantes) => {
-  // à compléter
+export const totalPoints = (etudiants) => {
+  const result = []
+
+  etudiants.forEach(etudiant => {
+      let totalNote = 0
+      
+      etudiant.notes.forEach(note => {
+          totalNote = totalNote + note
+      })
+
+      result.push({nom: etudiant.nom, total: totalNote})
+  })
+
+  return result
 }
 
 /**
@@ -41,8 +61,18 @@ export const totalPoints = (etudiantes) => {
  *   { nom: "Grace", competences: ["HTML", "Python"] }
  * ], "JS") → ["Ada"]
  */
-export const aMaitriseCompetence = (etudiantes, competence) => {
-  // à compléter
+export const aMaitriseCompetence = (etudiants, competence) => {
+  const result = []
+
+  etudiants.forEach(etudiant => {
+
+      if (etudiant.competences.includes(competence)) {
+              result.push(etudiant.nom)
+      }
+
+  })
+
+  return result
 }
 
 /**
