@@ -13,7 +13,15 @@
  * ]) → ["Ada", "Augusta", "Grace"]
  */
 export const tousLesPrenoms = (personnes) => {
-  // à compléter
+
+  let result = []
+  personnes.forEach(personne => {
+      personne.prenoms.forEach(prenom => {
+          result.push(prenom)
+      })
+  })
+
+  return result
 }
 
 /**

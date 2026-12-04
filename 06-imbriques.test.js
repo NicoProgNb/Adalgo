@@ -5,7 +5,19 @@ import { tousLesPrenoms, totalPoints, aMaitriseCompetence, projetsEnRetard, resu
 // Pense aux cas limites : tableau vide, aucun résultat, un seul élément.
 
 describe("tousLesPrenoms", () => {
-  it.todo("à compléter")
+
+  it("retourne les prénom dans un tableau", () => {
+    expect(tousLesPrenoms([
+      { nom: "Lovelace", prenoms: ["Ada", "Augusta"] }, 
+      { nom: "Hopper", prenoms: ["Grace"] }
+    ])).toEqual(["Ada", "Augusta", "Grace"])
+    
+  })
+
+  it("retourne un tableau vide, si le tableau d'entrée est vide ou pas de prénom", () => {
+    expect(tousLesPrenoms([])).toEqual([]);
+  });
+
 })
 
 describe("totalPoints", () => {
