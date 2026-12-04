@@ -55,12 +55,26 @@ FIN
 
 ```text
 VARIABLES
+    etudiants : ARRAY
+    competence : STRING
+    result : ARRAY
 
 INIT
-
+    LIRE etudiants
+    LIRE competence
+    result = []
 
 DEBUT FUNCTION aMaitriseCompetence( etudiantes, competence )
 
+    POUR CHAQUE etudiant dans etudiants
+
+        SI competence est présente dans etudiant.competences ALORS
+            AJOUTER etudiant.nom dans result
+        FIN SI
+
+    FIN POUR CHAQUE
+
+    RETURN result
 
 FIN
 ```

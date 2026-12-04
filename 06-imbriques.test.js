@@ -19,6 +19,8 @@ describe("tousLesPrenoms", () => {
 
 })
 
+// =============================
+
 describe("totalPoints", () => {
 
   it("retourne les objets etudiant > {nom + totalPoint}", () => {
@@ -31,9 +33,26 @@ describe("totalPoints", () => {
 
 })
 
+// =============================
+
 describe("aMaitriseCompetence", () => {
-  it.todo("à compléter")
+
+  it("retourne le nom des étudiants qui ont la compétence recherchée", () => {
+    expect(aMaitriseCompetence([
+      { nom: "prenom1", competences: ["HTML", "CSS"] }, 
+      { nom: "prenom2", competences: ["JS"] }
+    ], "JS")).toEqual(["prenom2"])
+  })
+
+  it("retourne un tableau vide si personne ne possède la compétence", () => {
+    expect(aMaitriseCompetence([
+      { nom: "prenom1", competences: ["HTML", "CSS", "JS"] }
+    ], "REACT")).toEqual([])
+  })
+
 })
+
+// =============================
 
 describe("projetsEnRetard", () => {
   it.todo("à compléter")
