@@ -6,7 +6,12 @@
  * Retourne l'indice de la valeur dans le tableau, ou -1 si absente.
  * Sans .indexOf().
  */
-export const rechercheLineaire = (tableau, valeur) => { /* à compléter */ }
+export const rechercheLineaire = (tableau, valeur) => { 
+  for (let i = 0; i < tableau.length; i++) {
+    if (tableau[i] === valeur) return i
+  }
+  return -1
+}
 
 /**
  * Recherche dichotomique sur un tableau TRIÉ.
