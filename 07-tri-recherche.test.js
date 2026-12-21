@@ -37,7 +37,12 @@ describe("rechercheDict", () => {
 // =============================
 
 describe("triBulles", () => {
-  it.todo("à compléter")
+
+  it("retourne un nouveau tableau trié", () => 
+    {
+      expect(triBulles([1, 6, 3, 12])).toEqual([1, 3, 6, 12])
+  })
+
 })
 
 // =============================

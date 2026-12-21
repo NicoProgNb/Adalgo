@@ -39,7 +39,6 @@ INIT
     LIRE valeur
     gauche = 0
     droite = longueur(tableau) - 1
-    milieu = 
 
 DEBUT FUNCTION rechercheDict( tableau, valeur )
 
@@ -63,13 +62,27 @@ FIN
 ```text
 VARIABLES
 
+    tableau: ARRAY
+    i: INT
+    j: INT
+    temp: INT
 
 INIT
 
+    i = 0
+    j = 0
 
-DEBUT FUNCTION (  )
+DEBUT FUNCTION triBulles( tableau )
 
-
+    POUR i DE 0 à longueur(tableau) - 1
+        POUR j DE 0 à longueur(tableau) - i - 1
+            SI tableau[j] > tableau[j+1]
+                temp ← tableau[j]
+                tableau[j] ← tableau[j+1]
+                tableau[j+1] ← temp
+            FIN SI
+        FIN POUR
+    FIN POUR
 
 FIN
 ```
