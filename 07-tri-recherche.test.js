@@ -6,17 +6,46 @@ import { rechercheLineaire, rechercheDict, triBulles, rechercheNative, triNatif,
 // - la valeur absente / tableau vide
 // - les cas limites (premier élément, dernier élément, un seul élément)
 
+// =============================
+
 describe("rechercheLineaire", () => {
-  it.todo("à compléter")
+  
+  it("retourne l'index de la valeur dans le tableau", () => {
+    expect(rechercheLineaire([5, 8, 16, 22], 8)).toBe(1)
+  })
+
+  it("retourne -1 si la valeur ne se trouve pas dans le tableau", () => {
+    expect(rechercheLineaire([5, 8, 16, 22], 7)).toBe(-1)
+  })
+
 })
+
+// =============================
 
 describe("rechercheDict", () => {
-  it.todo("à compléter")
+
+  it("retourne l'index de la valeur dans le tableau", () => {
+    expect(rechercheDict([5, 8, 16, 22], 8)).toBe(1)
+  })
+
+  it("retourne -1 si la valeur ne se trouve pas dans le tableau", () => {
+    expect(rechercheDict([5, 8, 16, 22], 7)).toBe(-1)
+  })
+  
 })
 
+// =============================
+
 describe("triBulles", () => {
-  it.todo("à compléter")
+
+  it("retourne un nouveau tableau trié", () => 
+    {
+      expect(triBulles([1, 6, 3, 12])).toEqual([1, 3, 6, 12])
+  })
+
 })
+
+// =============================
 
 describe("rechercheNative", () => {
   it.todo("à compléter")
