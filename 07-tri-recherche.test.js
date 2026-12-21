@@ -6,6 +6,8 @@ import { rechercheLineaire, rechercheDict, triBulles, rechercheNative, triNatif,
 // - la valeur absente / tableau vide
 // - les cas limites (premier élément, dernier élément, un seul élément)
 
+// =============================
+
 describe("rechercheLineaire", () => {
   
   it("retourne l'index de la valeur dans le tableau", () => {
@@ -18,13 +20,27 @@ describe("rechercheLineaire", () => {
 
 })
 
+// =============================
+
 describe("rechercheDict", () => {
-  it.todo("à compléter")
+
+  it("retourne l'index de la valeur dans le tableau", () => {
+    expect(rechercheDict([5, 8, 16, 22], 8)).toBe(1)
+  })
+
+  it("retourne -1 si la valeur ne se trouve pas dans le tableau", () => {
+    expect(rechercheDict([5, 8, 16, 22], 7)).toBe(-1)
+  })
+  
 })
+
+// =============================
 
 describe("triBulles", () => {
   it.todo("à compléter")
 })
+
+// =============================
 
 describe("rechercheNative", () => {
   it.todo("à compléter")

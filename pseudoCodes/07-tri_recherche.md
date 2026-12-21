@@ -27,14 +27,34 @@ FIN
 ## Exo 2
 ```text
 VARIABLES
+    tableau: ARRAY
+    valeur: INT
+    gauche: INT
+    droite: INT
+    milieu: INT
 
 
 INIT
+    LIRE tableau
+    LIRE valeur
+    gauche = 0
+    droite = longueur(tableau) - 1
+    milieu = 
 
+DEBUT FUNCTION rechercheDict( tableau, valeur )
 
-DEBUT FUNCTION (  )
+    TANT QUE gauche ≤ droite
+        milieu ← ENTIER INFERIEUR((gauche + droite) / 2)
+        SI tableau[milieu] = valeur
+            RETOURNER milieu
+        SINON SI tableau[milieu] < valeur
+            gauche ← milieu + 1
+        SINON
+            droite ← milieu - 1
+        FIN SI
+    FIN TANT QUE
 
-
+    RETOURNER -1
 
 FIN
 ```

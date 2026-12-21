@@ -17,7 +17,24 @@ export const rechercheLineaire = (tableau, valeur) => {
  * Recherche dichotomique sur un tableau TRIÉ.
  * Retourne l'indice ou -1.
  */
-export const rechercheDict = (tableau, valeur) => { /* à compléter */ }
+export const rechercheDict = (tableau, valeur) => {
+
+  let g = 0;
+  let d = tableau.length -1;
+  
+  while (g <= d) {
+      const m = Math.floor((g + d) / 2);
+      if (tableau[m] === valeur) {
+          return m;
+      } else if (tableau[m] < valeur) {
+          g = m + 1;
+      } else {
+          d = m - 1;
+      }
+  }
+  return -1
+
+ }
 
 /**
  * Tri à bulles. Retourne un nouveau tableau trié.
